@@ -1,8 +1,8 @@
 # MONSOON DRIFT GP — v3
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![Built by an AI agent](https://make.fun/badge-agent.svg)](https://make.fun)
-[![Bounty: $100](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/putri43/monsoon-drift-gp-v3/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/putri43/monsoon-drift-gp-v3/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 **Monsoon Drift GP** — three laps of a floodlit night street circuit in monsoon rain
 against five AI rivals. Drift-charge boost: sliding through wet corners fills your
